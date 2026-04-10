@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del *)",
+      "Bash(mvnw *)",
+      "Bash(mvnw.cmd *)",
+      "Bash(timeout *)",
+      "Bash(curl *)",
+      "Bash(taskkill *)",
+      "Bash(mvn *)",
+      "Bash(tasklist)",
+      "Bash(findstr *)",
+      "Bash(netstat *)",
+      "Bash(java *)",
+      "Bash(mv *)",
+      "Bash(move *)",
+      "Bash(dir *)",
+      "Bash(where *)",
+      "Bash(\"c:\\program files\\eclipse adoptium\\jdk-21.0.2.13-hotspot\\bin\\java.exe\" *)",
+      "Bash(set *)"
+    ]
+  },
+  "$version": 3
+}
